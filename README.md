@@ -4,9 +4,9 @@ Aether shows what's taking up space on your Mac, such as duplicate and similar p
 
 ## Download
 
-**[Download Aether 0.1](https://github.com/magsystech2/aether-download/releases/download/v0.1/Aether-0.1.dmg)** (disk image, 6 MB) · macOS 14 or later · Apple silicon and Intel
+**[Download Aether 0.1](https://github.com/magsystech2/aether-download/releases/download/v0.1/Aether-0.1.dmg)** (disk image, 7 MB) · macOS 14 or later · Apple silicon and Intel
 
-This is an early test build, notarized by Apple.
+This is an early test build, 0.1 (build 3) from December 20, 2026, notarized by Apple. It has no limit on moves to the Trash; Aether Pro will be sold only in the Mac App Store version.
 
 ## Install
 
